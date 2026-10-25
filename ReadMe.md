@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! My Name is Oreoluwa Ajiboye <br>I am a passionate Full Stack Developer, currently 2nd year Studying CS at UofT<br>I love to take ideas and finding solution to problem in which seem impossible <br>🔭 I’m currently working on 2 projects: UofT Marketplace, and Bookmarking extension for coding resources(CodeResMark)<br>🌱 I’m currently learning Databases and Backend Development<br>💬 Ask me about anything! Don't be after to reach out through email: samuel.ajiboye456@gmail.com<br>⚡ Fun fact: I love drawing, reading, sports (Mainly Soccer and Basketball but any is fine) and watching shows/movies (anime preferably) on my spear time
+Hello! My Name is Oreoluwa Ajiboye <br>I am a passionate Full Stack Developer, currently 2nd year Studying CS at UofT<br>I love to take ideas and finding solution to problem in which seem impossible <br>🔭 I’m currently working on 2 projects: Stock Prediction Assistant, and Bookmarking extension for coding resources(CodeResMark)<br>🌱 I’m currently learning Databases and Backend Development<br>💬 Ask me about anything! Don't be after to reach out through email: samuel.ajiboye456@gmail.com<br>⚡ Fun fact: I love drawing, reading, sports (Mainly Soccer and Basketball but any is fine) and watching shows/movies (anime preferably) on my spear time
 
 
 ## 🌐 Socials:
